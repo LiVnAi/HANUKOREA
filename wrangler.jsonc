@@ -1,0 +1,78 @@
+# Wrangler configuration file for HANUKOREA du hoc Han Quoc
+# See https://developers.cloudflare.com/workers/wrangler/ for full reference
+
+name = "hanukorea-du-hoc"
+
+# Account ID - uncomment and fill in your Cloudflare account ID
+# account_id = "1234567890abcdef"
+
+# Compatibility date for Workers API
+compatibility_date = "2025-01-01"
+
+# Compatibility flags for Workers
+compatibility_flags = []
+
+# If this Worker is powering a website, specify the site output directory
+# workers_site = "./dist"
+
+# Compress Worker output
+# minify = true
+
+# [vars] - Environment variables for your Worker
+# [[vars]]
+#   name = "VARIABLE_NAME"
+#   value = "default_value"
+
+# [settings] - Additional Worker settings
+# timeout = 60
+# max_memory = 1024
+
+# Rotate logs
+# rotate_logs = true
+
+# [ai] - AI bindings (if needed)
+# [[ai]]
+#   type = "hf"
+#   name = "@cf/meta/llama-3-8b"
+
+# [r2] - R2 storage bindings (if needed)
+# [[r2]]
+#   binding = "MY_R2"
+#   bucket_name = "my-bucket"
+
+# [queue] - Queue bindings (if needed)
+# [[queue]]
+#   binding = "MY_QUEUE"
+#   queue = "my-queue"
+
+# [hyperdrive] - Database acceleration (if needed)
+# [[hyperdrive]]
+#   binding = "MY_HYPERDRIVE"
+#   connection_string = "mysql://user:pass@host:port/db"
+
+# Bindings for your Worker script
+# [[bindings]]
+#   service = "my-service"
+#   key = "my-key"
+
+# Example: serve static files from the output directory
+# [[platform]]
+#   deploy = "edge"
+
+# Redirect rules (if needed)
+# [[routes]]
+#   path = "/*"
+#   zone = "example.com"
+
+# Example: Add a custom domain
+# [[custom_domain]]
+#   hostname = "api.hanukorea.com"
+
+# Development settings
+# [dev]
+#   port = 8787
+#   hostname = "localhost"
+
+# [[namespaces]]
+#   binding = "MY_NS"
+#   type = "workers KV"
