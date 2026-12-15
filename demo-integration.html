@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="vi"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>HANUKOREA - Demo Integration</title>
+<link rel="stylesheet" href="styles.css">
+<!-- Color scheme reference -->
+<script type="application/json">
+  window.HANUKOREA_COLORS = {
+    snow: '#fbf9fa',
+    mist: '#f3edf0',
+    blossom: '#e9a3b8',
+    blossomDeep: '#c24d78',
+    plum: '#3a2230',
+    plumSoft: '#6e5563',
+    line: '#e8dde2'
+  };
+</script>
+</head><body>
+
+<header class="bar">
+  <div class="wrap">
+    <div class="logo">HANU<span>KOREA</span></div>
+    <nav>
+      <a class="nav-link" href="#why"><span lang="vi">Vì sao Hàn Quốc</span><span lang="ko">왜 한국인가</span></a>
+      <a class="nav-link" href="#visa"><span lang="vi">Visa</span><span lang="ko">비자</span></a>
+      <a class="nav-link" href="#schools"><span lang="vi">Trường liên kết</span><span lang="ko">협력 대학</span></a>
+      <a class="nav-link" href="#process"><span lang="vi">Quy trình</span><span lang="ko">진행 절차</span></a>
+      <a class="nav-link" href="#contact"><span lang="vi">Liên hệ</span><span lang="ko">문의</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button class="lang-btn active" id="b-vi" aria-pressed="true">Tiếng Việt</button>
+      <button class="lang-btn" id="b-ko" aria-pressed="false">한국어</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span lang="vi">Tư vấn du học Hàn Quốc</span><span lang="ko">한국 유학 상담</span></p>
+      <h1>
+        <span lang="vi">Học tại Hàn Quốc,<br><em>học phí hợp lý</em>, học bổng rộng mở</span>
+        <span lang="ko">한국에서 공부하세요,<br><em>합리적인 학비</em>와 다양한 장학금</span>
+      </h1>
+      <p class="lead">
+        <span lang="vi">Chúng tôi giúp học sinh THPT và sinh viên đã tốt nghiệp đại học tại Việt Nam chọn trường phù hợp, làm hồ sơ, xin visa và hướng dẫn đổi sang visa cư trú dài hạn sau khi học xong.</span>
+        <span lang="ko">베트남 고등학생과 대학 졸업생이 알맞은 대학을 고르고, 서류와 비자를 준비하고, 졸업 후 장기 체류 비자로 변경하는 과정까지 안내해 드립니다.</span>
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#contact"><span lang="vi">Nhận tư vấn miễn phí</span><span lang="ko">무료 상담 받기</span></a>
+        <a class="btn" href="#process"><span lang="vi">Xem quy trình</span><span lang="ko">절차 보기</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <p class="eyebrow"><span lang="vi">Vì sao chọn Hàn Quốc</span><span lang="ko">왜 한국인가</span></p>
+      <h2><span lang="vi">Ba lý do để bắt đầu từ bây giờ</span><span lang="ko">지금 시작해야 하는 세 가지 이유</span></h2>
+      <div class="why">
+        <article>
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v18M8 7.5c0-1.4 1.8-2.5 4-2.5s4 1 4 2.5-1.8 2.5-4 2.5-4 1-4 2.5 1.8 2.5 4 2.5 4-1.1 4-2.5"/></svg></div>
+          <h3><span lang="vi">Học phí thấp</span><span lang="ko">낮은 학비</span></h3>
+          <p><span lang="vi">Nhiều trường đại học tại Hàn Quốc có mức học phí dễ tiếp cận hơn so với các nước nói tiếng Anh.</span><span lang="ko">영어권 국가에 비해 학비 부담이 적은 대학이 많습니다.</span></p>
+        </article>
+        <article>
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div>
+          <h3><span lang="vi">Nhiều học bổng</span><span lang="ko">다양한 장학금</span></h3>
+          <p><span lang="vi">Học bổng theo kết quả học tập và trình độ tiếng Hàn (TOPIK).</span><span lang="ko">성적과 한국어 능력(TOPIK)에 따른 장학금이 있습니다.</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="schools">
+    <div class="wrap">
+      <p class="eyebrow"><span lang="vi">Trường liên kết</span><span lang="ko">협력 대학</span></p>
+      <h2><span lang="vi">26 trường liên kết với chúng tôi</span><span lang="ko">저희와 협력하는 대학 26곳</span></h2>
+      <div class="schools">
+        <div class="sg">
+          <h3><span><span lang="vi">Hệ cao đẳng · 13 trường</span><span lang="ko">전문대학 · 13곳</span></span><small>D-2-1</small></h3>
+          <ol>
+            <li><i>1</i><div><b>Serveong University</b><span>서영대학교</span></div></li>
+            <li><i>2</i><div><b>Jangan University</b><span>장안대학교</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="blush">
+    <div class="wrap">
+      <p class="eyebrow"><span lang="vi">Quy trình</span><span lang="ko">진행 절차</span></p>
+      <h2><span lang="vi">Năm bước từ tư vấn đến ngày nhập học</span><span lang="ko">상담부터 입학까지 5단계</span></h2>
+      <ol class="steps">
+        <li><b><span lang="vi">Tư vấn</span><span lang="ko">상담</span></b><span lang="vi">Tìm hiểu mục tiêu, học lực, ngân sách.</span><span lang="ko">목표, 성적, 예산 확인</span></li>
+        <li><b><span lang="vi">Chọn trường</span><span lang="ko">대학 선정</span></b><span lang="vi">Đề xuất danh sách trường và học bổng phù hợp.</span><span lang="ko">알맞은 대학과 장학금 제안</span></li>
+        <li><b><span lang="vi">Hồ sơ</span><span lang="ko">서류 준비</span></b><span lang="vi">Hỗ trợ miễn phí chuẩn bị, dịch thuật và nộp hồ sơ đúng hạn.</span><span lang="ko">서류 준비·번역·기한 내 제출을 무료로 지원</span></li>
+        <li><b><span lang="vi">Visa</span><span lang="ko">비자 신청</span></b><span lang="vi">Hướng dẫn nộp hồ sơ xin visa du học.</span><span lang="ko">유학 비자 신청 안내</span></li>
+        <li><b><span lang="vi">Nhập học</span><span lang="ko">입학·정착</span></b><span lang="vi">Hỗ trợ ổn định cuộc sống và theo dõi sau nhập học.</span><span lang="ko">정착 지원과 입학 후 관리</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow"><span lang="vi">Câu hỏi thường gặp</span><span lang="ko">자주 묻는 질문</span></p>
+      <h2><span lang="vi">Bạn có thể đang thắc mắc</span><span lang="ko">궁금하실 수 있는 점</span></h2>
+      <details><summary><span lang="vi">Tôi chưa biết tiếng Hàn thì có đi được không?</span><span lang="ko">한국어를 몰라도 갈 수 있나요?</span></summary><p><span lang="vi">Được. Nhiều bạn bắt đầu bằng khóa tiếng Hàn tại trường, sau đó vào chương trình chính khi đạt trình độ yêu cầu.</span><span lang="ko">가능합니다. 대부분 대학 부설 어학당에서 시작해 요구 수준에 도달하면 정규 과정에 진학합니다.</span></p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="eyebrow"><span lang="vi">Liên hệ</span><span lang="ko">문의</span></p>
+      <h2><span lang="vi">Bắt đầu hành trình của bạn</span><span lang="ko">여러분의 여정을 시작하세요</span></h2>
+      <p><span lang="vi">Nhắn cho chúng tôi để được tư vấn lộ trình, trường và học bổng phù hợp.</span><span lang="ko">연락 주시면 알맞은 경로와 대학, 장학금을 안내해 드립니다.</span></p>
+      <div class="chan">
+        <div><small><span lang="vi">Tư vấn viên</span><span lang="ko">상담 담당</span></small><strong><span lang="vi">Chị Loan</span><span lang="ko">Loan 님</span></strong>
+          <p><span class="k"><span lang="vi">Điện thoại</span><span lang="ko">전화</span></span>0982.494.891</p>
+          <p><span class="k">Zalo</span>0962.986.775</p></div>
+        <div><small><span lang="vi">Tư vấn viên</span><span lang="ko">상담 담당</span></small><strong><span lang="vi">Chị Dung</span><span lang="ko">Dung 님</span></strong>
+          <p><span class="k"><span lang="vi">Điện thoại</span><span lang="ko">전화</span></span>010.7367.3001</p></div>
+        <div><small><span lang="vi">Tư vấn viên</span><span lang="ko">상담 담당</span></small><strong><span lang="vi">Anh Linh</span><span lang="ko">Linh 님</span></strong>
+          <p><span class="k"><span lang="vi">Điện thoại</span><span lang="ko">전화</span></span>010.2910.6363</p>
+          <p><span class="k">Zalo</span>+82.102910.6363</p></div>
+        <div class="soon"><small>Facebook · Zalo</small><strong><span lang="vi">Trang chính thức sẽ cập nhật sau</span><span lang="ko">공식 페이지는 곧 업데이트됩니다</span></strong></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span lang="vi">© HANUKOREA. Thông tin mang tính tham khảo, vui lòng liên hệ để biết điều kiện mới nhất.</span><span lang="ko">© HANUKOREA. 참고용 정보이며 최신 조건은 문의해 주세요.</span></div></footer>
+
+<!-- Petals animation canvas -->
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<script>
+/* ============================================================
+   Integrated Petals Animation
+   Uses CSS variables from the stylesheet
+   ============================================================ */
+(function(){
+  var root=document.documentElement;
+  function setL(l){
+    root.setAttribute('data-l',l);root.lang=l;
+    document.getElementById('b-vi').setAttribute('aria-pressed',l==='vi');
+    document.getElementById('b-ko').setAttribute('aria-pressed',l==='ko');
+    try{localStorage.setItem('l',l)}catch(e){}
+  }
+  var s='vi';try{s=localStorage.getItem('l')||'vi'}catch(e){}
+  setL(s==='ko'?'ko':'vi');
+  document.getElementById('b-vi').onclick=function(){setL('vi')};
+  document.getElementById('b-ko').onclick=function(){setL('ko')};
+
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var c=document.getElementById('petals'),x=c.getContext('2d'),W,H,P=[];
+  function size(){var r=c.getBoundingClientRect();W=c.width=r.width;H=c.height=r.height}
+  size();window.addEventListener('resize',size);
+  var n=W<600?18:34;
+  for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,r:5+Math.random()*6,vy:.3+Math.random()*.5,vx:.15+Math.random()*.4,a:Math.random()*6,va:(Math.random()-.5)*.03});
+  function petal(p){
+    x.save();x.translate(p.x,p.y);x.rotate(p.a);
+    x.fillStyle='rgba(233,163,184,.55)';
+    x.beginPath();x.moveTo(0,-p.r);
+    x.bezierCurveTo(p.r,-p.r*.6,p.r*.8,p.r*.7,0,p.r);
+    x.bezierCurveTo(-p.r*.8,p.r*.7,-p.r,-p.r*.6,0,-p.r);
+    x.fill();x.restore();
+  }
+  function tick(){
+    x.clearRect(0,0,W,H);
+    P.forEach(function(p){
+      p.x+=p.vx+Math.sin(p.y/40)*.3;p.y+=p.vy;p.a+=p.va;
+      if(p.y>H+10){p.y=-10;p.x=Math.random()*W}
+      if(p.x>W+10)p.x=-10;
+      petal(p);
+    });
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+</script>
+
+</body></html>

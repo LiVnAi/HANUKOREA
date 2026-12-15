@@ -1,0 +1,67 @@
+/* ============================================================
+   HANUKOREA Typography Configuration
+   ============================================================ */
+
+/* Font families for the HANUKOREA du học Hàn Quốc website */
+export const typography = {
+  /* Display fonts - for headings */
+  display: {
+    primary: "'Playfair Display', 'Noto Serif KR', 'Batang', serif",
+    fallback: 'serif'
+  },
+
+  /* Body fonts - for paragraph text */
+  body: {
+    primary: "'Be Vietnam Pro', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif",
+    fallback: 'system-ui, sans-serif'
+  },
+
+  /* Size scale */
+  sizes: {
+    eyebrow: '.78rem',
+    lead: '1.15rem',
+    h1: 'clamp(2.1rem, 6vw, 3.7rem)',
+    h2: 'clamp(1.6rem, 4vw, 2.3rem)',
+    h3: '1.2rem',
+    body: '16px',
+    caption: '.88rem',
+    small: '.85rem',
+    tiny: '.76rem'
+  },
+
+  /* Line height scale */
+  lineHeight: {
+    tight: '1.25',
+    normal: '1.7',
+    loose: '1.5'
+  },
+
+  /* Font weight scale */
+  weights: {
+    normal: 400,
+    medium: 500,
+    semibold: 600,
+    bold: 700,
+    displayBold: 700
+  }
+}
+
+/* ============================================================
+   Typography Usage Guide
+   ============================================================ */
+
+usage: {
+  headings: {
+    h1: 'Hero section main headline',
+    h2: 'Section subheadings (why, schools, etc.)',
+    h3: 'Path/section subheadings'
+  },
+  bodyText: {
+    paragraph: 'Article content, list items, form labels',
+    caption: 'Secondary information, notes, dates'
+  },
+  specialElements: {
+    eyebrow: 'Section introduction text in uppercase',
+    lead: 'Hero section descriptive text'
+  }
+}

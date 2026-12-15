@@ -1,0 +1,184 @@
+/* ============================================================
+   HANUKOREA Component Styles
+   ============================================================ */
+
+/* === Navigation Links === */
+.nav-link {
+  position: relative;
+  color: var(--plum-soft);
+  text-decoration: none;
+  font-size: .92rem;
+  padding-bottom: 2px;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--blossom-deep);
+  transition: width .3s ease;
+}
+.nav-link:hover::after { width: 100; }
+
+/* === CTA Buttons === */
+.cta-group { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+/* Primary CTA */
+.cta-primary {
+  display: inline-block;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1.5px solid var(--blossom-deep);
+  color: #fff;
+  background: var(--blossom-deep);
+  transition: all .2s ease;
+}
+.cta-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(194, 77, 120, .3);
+}
+
+/* Secondary CTA */
+.cta-secondary {
+  display: inline-block;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1.5px solid var(--plum);
+  color: var(--plum);
+  background: transparent;
+  transition: all .2s ease;
+}
+.cta-secondary:hover {
+  background: var(--blossom);
+  color: var(--blossom-deep);
+}
+
+/* === Feature Cards (Why Section) === */
+.feature-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+}
+
+/* === School Cards === */
+.school-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: border-color .2s ease;
+}
+.school-card:hover {
+  border-color: var(--blossom);
+}
+
+/* === Path Items === */
+.path-item {
+  border-top: 3px solid var(--blossom);
+  padding-top: 18px;
+  margin-bottom: 24px;
+  transition: border-color .2s ease;
+}
+.path-item:hover {
+  border-color: var(--blossom-deep);
+}
+
+/* === Visa Pills === */
+.visa-pill {
+  flex: 1 1 150px;
+  min-width: 0;
+  padding: 18px 16px;
+  border: 1px solid var(--line);
+  background: #fff;
+  margin: 0 -1px -1px 0;
+  transition: background .2s ease, transform .2s ease;
+}
+.visa-pill:hover {
+  background: #faf0f5;
+  transform: translateY(-2px);
+}
+
+/* === Steps Numbers === */
+.step-number {
+  display: block;
+  font-family: var(--f-display);
+  font-size: 2rem;
+  color: var(--blossom);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+/* === Details Widget === */
+.faq-detail {
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0;
+}
+.faq-summary {
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.faq-summary::after {
+  content: '+';
+  color: var(--blossom-deep);
+  font-size: 1.2rem;
+  transition: transform .3s ease;
+}
+.faq-detail[open] .faq-summary::after {
+  content: '−';
+}
+
+/* === Contact Channels === */
+.contact-channel {
+  background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 14px;
+  padding: 18px 20px;
+  transition: background .2s ease;
+}
+.contact-channel:hover {
+  background: rgba(255, 255, 255, .15);
+}
+
+/* === Language Buttons === */
+.lang-btn {
+  font: inherit;
+  font-size: .85rem;
+  border: 0;
+  background: transparent;
+  color: var(--plum-soft);
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: color .2s ease, background .2s ease;
+}
+.lang-btn.active,
+.lang-btn:hover {
+  color: var(--plum);
+}
+.lang-btn.active {
+  background: var(--plum);
+  color: #fff;
+}
+
+/* === Reduced Motion === */
+@media (prefers-reduced-motion: reduce) {
+  .cta-primary:hover { transform: none; }
+  .cta-secondary:hover { transform: none; }
+  .feature-card:hover { transform: none; }
+  .school-card:hover { transform: none; }
+  .visa-pill:hover { transform: none; }
+}

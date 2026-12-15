@@ -1,0 +1,55 @@
+/* ============================================================
+   HANUKOREA Color Scheme Configuration
+   ============================================================ */
+
+/* Color palette for the HANUKOREA du học Hàn Quốc website */
+export const colors = {
+  /* Snow/White base */
+  snow: '#fbf9fa',
+  mist: '#f3edf0',
+
+  /* Blossom pink accent */
+  blossom: '#e9a3b8',
+  blossomDeep: '#c24d78',
+  blossomSoft: '#fbe3eb',
+
+  /* Plum dark text */
+  plum: '#3a2230',
+  plumSoft: '#6e5563',
+
+  /* Line/ separator color */
+  line: '#e8dde2',
+
+  /* White with opacity */
+  whiteAlpha7: 'rgba(255, 255, 255, .7)',
+  whiteAlpha22: 'rgba(255, 255, 255, .22)',
+
+  /* Footer text */
+  footerText: '#b99fac'
+}
+
+/* ============================================================
+   Color Usage Guide
+   ============================================================ */
+
+color-usage: {
+  background: {
+    default: 'var(--snow)',
+    mistBand: 'var(--mist)',
+    blushSection: '#fdf1f5'
+  },
+  text: {
+    primary: 'var(--plum)',
+    secondary: 'var(--plum-soft)',
+    footer: 'var(--footerText)'
+  },
+  accent: {
+    primary: 'var(--blossom)',
+    primaryDeep: 'var(--blossomDeep)',
+    highlight: 'var(--blossom-deep)'
+  },
+  borders: {
+    default: 'var(--line)',
+    highlight: '3px solid var(--blossom)'
+  }
+}
